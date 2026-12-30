@@ -1,6 +1,6 @@
 # Hi, I'm Xinbo Zhang 👋
 
-**Founder [@CorintAI](https://github.com/corintai)**
+**Founder [@CorintAI](https://github.com/corintai)**, and **Creator [@Codel](https://github.com/corintai/Codel)**
 
 At [Corint AI](https://corint.ai/), we're building an **Agentic Risk Operations Platform** where AI agents detect, investigate, and respond to risks. Our goal is for the platform to learn from each outcome and refine its own response strategies.
 
