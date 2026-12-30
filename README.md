@@ -8,14 +8,14 @@ We also build **[Codel](https://github.com/corintai/Codel)** (Corint Decision La
 
 ## 🛠 Personal Projects
 
-- 🤖 **[Righty](https://github.com/yikebocai/Righty)** — Delegate a task to a single AI agent or a team of agents directly from Codex.
-- 📊 **[Lefty](https://github.com/yikebocai/Lefty)** — Track remaining quotas for Codex, Antigravity, and Grok in the macOS menu bar or a floating window.
-- 🎙️ **[BeanMic](https://github.com/yikebocai/beanmic)** — My fork of [forrestchang/beanmic](https://github.com/forrestchang/beanmic). I added Auto Follow to route dictation to whichever of two Macs you're using, integrated voice input with WeType and Doubao IME, and redesigned the app and menu bar icons.
-- 🎛️ **[codex-model-switch](https://github.com/yikebocai/codex-model-switch)** — Switch the model and reasoning effort in Codex.
+- 🤖 **[Righty](https://github.com/HeyXinbo/Righty)** — Delegate a task to a single AI agent or a team of agents directly from Codex.
+- 📊 **[Lefty](https://github.com/HeyXinbo/Lefty)** — Track remaining quotas for Codex, Antigravity, and Grok in the macOS menu bar or a floating window.
+- 🎙️ **[BeanMic](https://github.com/HeyXinbo/beanmic)** — My fork of [forrestchang/beanmic](https://github.com/forrestchang/beanmic). I added Auto Follow to route dictation to whichever of two Macs you're using, integrated voice input with WeType and Doubao IME, and redesigned the app and menu bar icons.
+- 🎛️ **[codex-model-switch](https://github.com/HeyXinbo/codex-model-switch)** — Switch the model and reasoning effort in Codex.
 
 ## ✍️ Writing
 
-I collect my Chinese-language essays and research reports in **[Redig](https://github.com/yikebocai/Redig)**. Topics include AI agents, enterprise data governance, payments, and risk management.
+I collect my Chinese-language essays and research reports in **[Redig](https://github.com/HeyXinbo/Redig)**. Topics include AI agents, enterprise data governance, payments, and risk management.
 
 ## 🎯 Areas of Focus
 
