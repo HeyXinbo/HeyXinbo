@@ -1,4 +1,4 @@
-# Hi, I'm Bryan Zhang 👋
+# Hi, I'm Xinbo Zhang 👋
 
 **Founder [@CorintAI](https://github.com/corintai)**
 
